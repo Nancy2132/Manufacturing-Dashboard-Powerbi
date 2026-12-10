@@ -1,9 +1,20 @@
 # Manufacturing Operations Dashboard
-![Overview](Screenshots/1_Overview.png)
-![Production](Screenshots/2_Production.png)
-![Attendance](Screenshots/3_Attendance.png)
-![Manpower](Screenshots/4_Manpower.png)
-![Key Insights](Screenshots/5_Key_Insights.png)
+## Dashboard Screenshots
+
+### 1. Overview
+![Overview](./Screenshots/1_Overview.png)
+
+### 2. Production
+![Production](./Screenshots/2_Production.png)
+
+### 3. Attendance
+![Attendance](./Screenshots/3_Attendance.png)
+
+### 4. Manpower
+![Manpower](./Screenshots/4_Manpower.png)
+
+### 5. Key Insights
+![Key Insights](./Screenshots/5_Key_Insights.png)
 
 A Power BI dashboard that brings production, attendance and manpower data
 into one view, so plant performance can be checked against targets.
