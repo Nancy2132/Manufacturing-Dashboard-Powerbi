@@ -2,19 +2,19 @@
 ## Dashboard Screenshots
 
 ### 1. Overview
-![Dashboard Screenshot]https://github.com/Nancy2132/Manufacturing-Dashboard-Powerbi/blob/939ae86ddabe1cf498beb36638f50b0f9d3f16f9/Screenshots/Overview.png
+![Overview](https://github.com/Nancy2132/Manufacturing-Dashboard-Powerbi/blob/939ae86ddabe1cf498beb36638f50b0f9d3f16f9/Screenshots/Overview.png)
 
 ### 2. Production
-![Production](./Screenshots/2_Production.png)
+![Production](https://github.com/Nancy2132/Manufacturing-Dashboard-Powerbi/blob/03375f5eb2a4814ea339e51e562d3884d4ae21f5/Screenshots/Production.png)
 
 ### 3. Attendance
-![Attendance](./Screenshots/3_Attendance.png)
+![Attendance](https://github.com/Nancy2132/Manufacturing-Dashboard-Powerbi/blob/03375f5eb2a4814ea339e51e562d3884d4ae21f5/Screenshots/Attendance.png)
 
 ### 4. Manpower
-![Manpower](./Screenshots/4_Manpower.png)
+![Manpower](https://github.com/Nancy2132/Manufacturing-Dashboard-Powerbi/blob/03375f5eb2a4814ea339e51e562d3884d4ae21f5/Screenshots/Manpower.png)
 
 ### 5. Key Insights
-![Key Insights](./Screenshots/5_Key Insights.png)
+![Key Insights](https://github.com/Nancy2132/Manufacturing-Dashboard-Powerbi/blob/03375f5eb2a4814ea339e51e562d3884d4ae21f5/Screenshots/Key%20Insights.png)
 
 A Power BI dashboard that brings production, attendance and manpower data
 into one view, so plant performance can be checked against targets.
