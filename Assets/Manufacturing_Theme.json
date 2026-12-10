@@ -1,0 +1,14 @@
+{
+  "name": "Manufacturing Dashboard",
+  "dataColors": ["#1F4E79", "#2E9BE6", "#F2A900", "#E4572E", "#2BA84A", "#6C757D", "#8E6BBF", "#17A2B8"],
+  "background": "#FFFFFF",
+  "foreground": "#1F2937",
+  "tableAccent": "#1F4E79",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "border": [{ "show": true, "color": { "solid": { "color": "#D9DEE5" } }, "radius": 8 }]
+      }
+    }
+  }
+}

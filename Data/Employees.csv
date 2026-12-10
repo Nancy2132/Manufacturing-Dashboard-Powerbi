@@ -1,0 +1,501 @@
+﻿Employee_ID,Employee_Name,Department_ID,Department,Designation,Assigned_Shift_ID,Assigned_Shift,Joining_Date,Employment_Status
+E001,Employee 001,D04,Warehouse,Store Assistant,S02,B,7/29/2025,Active
+E002,Employee 002,D03,Maintenance,Electrician,S01,A,12/4/2025,Active
+E003,Employee 003,D04,Warehouse,Material Handler,S03,C,5/21/2023,Active
+E004,Employee 004,D01,Production,Machine Operator,S02,B,10/11/2025,Active
+E005,Employee 005,D03,Maintenance,Electrician,S03,C,4/30/2024,Active
+E006,Employee 006,D01,Production,Production Technician,S02,B,3/11/2023,Active
+E007,Employee 007,D04,Warehouse,Store Assistant,S02,B,4/10/2025,Active
+E008,Employee 008,D01,Production,Line Operator,S03,C,9/4/2025,Active
+E009,Employee 009,D04,Warehouse,Store Assistant,S01,A,5/26/2024,Active
+E010,Employee 010,D01,Production,Production Technician,S01,A,1/17/2025,Active
+E011,Employee 011,D04,Warehouse,Store Assistant,S03,C,12/23/2023,Active
+E012,Employee 012,D01,Production,Production Technician,S02,B,7/27/2023,Active
+E013,Employee 013,D01,Production,Machine Operator,S02,B,9/6/2023,Active
+E014,Employee 014,D03,Maintenance,Maintenance Technician,S02,B,6/30/2025,Active
+E015,Employee 015,D03,Maintenance,Electrician,S01,A,6/30/2025,Active
+E016,Employee 016,D04,Warehouse,Material Handler,S02,B,11/12/2023,Active
+E017,Employee 017,D03,Maintenance,Electrician,S01,A,8/7/2023,Active
+E018,Employee 018,D01,Production,Production Technician,S03,C,12/29/2024,Active
+E019,Employee 019,D03,Maintenance,Electrician,S03,C,5/17/2024,Active
+E020,Employee 020,D02,Quality Control,Quality Inspector,S01,A,5/6/2023,Active
+E021,Employee 021,D03,Maintenance,Electrician,S02,B,9/10/2024,Active
+E022,Employee 022,D04,Warehouse,Material Handler,S02,B,8/29/2024,Active
+E023,Employee 023,D02,Quality Control,QC Technician,S01,A,2/3/2023,Active
+E024,Employee 024,D01,Production,Machine Operator,S01,A,3/23/2024,Active
+E025,Employee 025,D05,Packaging,Packaging Associate,S01,A,3/5/2023,Active
+E026,Employee 026,D01,Production,Line Operator,S01,A,12/25/2024,Active
+E027,Employee 027,D02,Quality Control,QC Technician,S03,C,12/28/2024,Active
+E028,Employee 028,D01,Production,Machine Operator,S03,C,7/2/2023,Active
+E029,Employee 029,D01,Production,Production Technician,S01,A,3/1/2025,Active
+E030,Employee 030,D02,Quality Control,QC Technician,S01,A,7/2/2024,Active
+E031,Employee 031,D01,Production,Line Operator,S02,B,5/3/2024,Active
+E032,Employee 032,D01,Production,Production Technician,S01,A,11/21/2024,Active
+E033,Employee 033,D01,Production,Line Operator,S01,A,5/10/2023,Active
+E034,Employee 034,D05,Packaging,Packing Operator,S03,C,2/5/2025,Active
+E035,Employee 035,D01,Production,Machine Operator,S03,C,5/2/2025,Active
+E036,Employee 036,D03,Maintenance,Electrician,S02,B,10/26/2023,Active
+E037,Employee 037,D01,Production,Machine Operator,S03,C,5/14/2024,Active
+E038,Employee 038,D01,Production,Production Technician,S01,A,9/26/2024,Active
+E039,Employee 039,D01,Production,Machine Operator,S03,C,4/10/2025,Active
+E040,Employee 040,D03,Maintenance,Maintenance Technician,S02,B,11/17/2024,Active
+E041,Employee 041,D02,Quality Control,QC Technician,S02,B,4/3/2023,Active
+E042,Employee 042,D01,Production,Machine Operator,S01,A,6/24/2024,Active
+E043,Employee 043,D01,Production,Production Technician,S01,A,4/24/2023,Active
+E044,Employee 044,D02,Quality Control,Quality Inspector,S01,A,10/10/2025,Active
+E045,Employee 045,D02,Quality Control,QC Technician,S01,A,10/9/2024,Active
+E046,Employee 046,D01,Production,Line Operator,S03,C,6/12/2024,Active
+E047,Employee 047,D04,Warehouse,Store Assistant,S01,A,6/16/2024,Active
+E048,Employee 048,D02,Quality Control,Quality Inspector,S03,C,9/18/2024,Active
+E049,Employee 049,D02,Quality Control,QC Technician,S01,A,12/30/2023,Active
+E050,Employee 050,D02,Quality Control,Quality Inspector,S02,B,1/24/2023,Active
+E051,Employee 051,D04,Warehouse,Material Handler,S03,C,6/3/2023,Active
+E052,Employee 052,D02,Quality Control,QC Technician,S01,A,1/6/2025,Active
+E053,Employee 053,D01,Production,Production Technician,S02,B,3/7/2025,Active
+E054,Employee 054,D04,Warehouse,Material Handler,S01,A,9/30/2025,Active
+E055,Employee 055,D01,Production,Machine Operator,S01,A,8/30/2024,Active
+E056,Employee 056,D01,Production,Line Operator,S03,C,6/4/2025,Active
+E057,Employee 057,D01,Production,Line Operator,S03,C,11/15/2023,Active
+E058,Employee 058,D02,Quality Control,QC Technician,S01,A,10/21/2025,Active
+E059,Employee 059,D01,Production,Machine Operator,S01,A,4/21/2024,Active
+E060,Employee 060,D05,Packaging,Packing Operator,S03,C,3/30/2025,Active
+E061,Employee 061,D05,Packaging,Packing Operator,S03,C,7/22/2024,Active
+E062,Employee 062,D01,Production,Line Operator,S03,C,12/25/2024,Active
+E063,Employee 063,D01,Production,Production Technician,S01,A,3/28/2025,Active
+E064,Employee 064,D01,Production,Production Technician,S03,C,9/21/2023,Active
+E065,Employee 065,D01,Production,Production Technician,S03,C,6/17/2023,Active
+E066,Employee 066,D01,Production,Production Technician,S02,B,8/15/2025,Active
+E067,Employee 067,D01,Production,Production Technician,S01,A,5/1/2025,Active
+E068,Employee 068,D05,Packaging,Packing Operator,S02,B,6/7/2023,Active
+E069,Employee 069,D01,Production,Machine Operator,S01,A,5/25/2023,Active
+E070,Employee 070,D03,Maintenance,Maintenance Technician,S01,A,7/8/2024,Active
+E071,Employee 071,D03,Maintenance,Maintenance Technician,S02,B,8/7/2023,Active
+E072,Employee 072,D04,Warehouse,Store Assistant,S03,C,3/20/2025,Active
+E073,Employee 073,D01,Production,Line Operator,S01,A,10/12/2025,Active
+E074,Employee 074,D01,Production,Machine Operator,S01,A,6/18/2024,Active
+E075,Employee 075,D03,Maintenance,Electrician,S03,C,11/10/2023,Active
+E076,Employee 076,D05,Packaging,Packaging Associate,S01,A,8/30/2024,Active
+E077,Employee 077,D03,Maintenance,Electrician,S01,A,6/3/2023,Active
+E078,Employee 078,D01,Production,Machine Operator,S03,C,10/14/2024,Active
+E079,Employee 079,D05,Packaging,Packing Operator,S03,C,5/26/2024,Active
+E080,Employee 080,D04,Warehouse,Material Handler,S01,A,4/30/2023,Active
+E081,Employee 081,D04,Warehouse,Store Assistant,S03,C,9/12/2023,Active
+E082,Employee 082,D02,Quality Control,QC Technician,S02,B,8/8/2025,Active
+E083,Employee 083,D02,Quality Control,Quality Inspector,S02,B,2/14/2024,Active
+E084,Employee 084,D01,Production,Production Technician,S02,B,8/7/2025,Active
+E085,Employee 085,D01,Production,Machine Operator,S01,A,9/17/2023,Active
+E086,Employee 086,D04,Warehouse,Material Handler,S03,C,4/26/2023,Active
+E087,Employee 087,D01,Production,Line Operator,S02,B,6/10/2023,Active
+E088,Employee 088,D04,Warehouse,Material Handler,S01,A,6/7/2023,Active
+E089,Employee 089,D05,Packaging,Packing Operator,S01,A,11/8/2023,Active
+E090,Employee 090,D01,Production,Line Operator,S01,A,1/24/2023,Active
+E091,Employee 091,D01,Production,Production Technician,S01,A,2/28/2023,Active
+E092,Employee 092,D02,Quality Control,QC Technician,S02,B,3/7/2024,Active
+E093,Employee 093,D01,Production,Production Technician,S02,B,8/16/2025,Active
+E094,Employee 094,D05,Packaging,Packing Operator,S01,A,7/18/2023,Active
+E095,Employee 095,D01,Production,Line Operator,S01,A,9/17/2024,Active
+E096,Employee 096,D01,Production,Machine Operator,S01,A,2/14/2024,Active
+E097,Employee 097,D02,Quality Control,Quality Inspector,S01,A,7/1/2025,Active
+E098,Employee 098,D01,Production,Production Technician,S03,C,4/19/2023,Active
+E099,Employee 099,D05,Packaging,Packing Operator,S03,C,12/8/2025,Active
+E100,Employee 100,D04,Warehouse,Material Handler,S03,C,12/4/2024,Active
+E101,Employee 101,D04,Warehouse,Material Handler,S01,A,8/9/2024,Active
+E102,Employee 102,D02,Quality Control,QC Technician,S03,C,5/21/2024,Active
+E103,Employee 103,D01,Production,Machine Operator,S02,B,10/19/2023,Active
+E104,Employee 104,D01,Production,Machine Operator,S02,B,4/1/2024,Active
+E105,Employee 105,D01,Production,Line Operator,S02,B,2/6/2024,Active
+E106,Employee 106,D01,Production,Machine Operator,S02,B,1/20/2025,Active
+E107,Employee 107,D01,Production,Production Technician,S03,C,9/30/2025,Active
+E108,Employee 108,D02,Quality Control,Quality Inspector,S01,A,8/9/2024,Active
+E109,Employee 109,D05,Packaging,Packing Operator,S02,B,5/30/2025,Active
+E110,Employee 110,D02,Quality Control,Quality Inspector,S02,B,11/12/2023,Active
+E111,Employee 111,D04,Warehouse,Material Handler,S01,A,1/30/2025,Active
+E112,Employee 112,D05,Packaging,Packaging Associate,S01,A,11/3/2024,Active
+E113,Employee 113,D01,Production,Line Operator,S03,C,4/3/2023,Active
+E114,Employee 114,D05,Packaging,Packaging Associate,S01,A,11/15/2025,Active
+E115,Employee 115,D04,Warehouse,Store Assistant,S02,B,5/6/2025,Active
+E116,Employee 116,D04,Warehouse,Store Assistant,S03,C,10/5/2023,Active
+E117,Employee 117,D02,Quality Control,QC Technician,S01,A,11/5/2024,Active
+E118,Employee 118,D01,Production,Machine Operator,S02,B,9/18/2024,Active
+E119,Employee 119,D02,Quality Control,QC Technician,S02,B,4/16/2025,Active
+E120,Employee 120,D04,Warehouse,Store Assistant,S02,B,10/18/2024,Active
+E121,Employee 121,D05,Packaging,Packaging Associate,S01,A,5/9/2023,Active
+E122,Employee 122,D01,Production,Production Technician,S02,B,4/3/2024,Active
+E123,Employee 123,D04,Warehouse,Material Handler,S02,B,1/1/2024,Active
+E124,Employee 124,D05,Packaging,Packaging Associate,S03,C,10/24/2023,Active
+E125,Employee 125,D01,Production,Machine Operator,S01,A,6/22/2023,Active
+E126,Employee 126,D01,Production,Line Operator,S03,C,4/24/2024,Active
+E127,Employee 127,D01,Production,Machine Operator,S03,C,8/28/2024,Active
+E128,Employee 128,D05,Packaging,Packaging Associate,S03,C,6/8/2024,Active
+E129,Employee 129,D01,Production,Machine Operator,S03,C,2/24/2025,Active
+E130,Employee 130,D05,Packaging,Packing Operator,S01,A,7/20/2025,Active
+E131,Employee 131,D03,Maintenance,Maintenance Technician,S01,A,10/6/2024,Active
+E132,Employee 132,D03,Maintenance,Maintenance Technician,S01,A,5/12/2024,Active
+E133,Employee 133,D04,Warehouse,Material Handler,S01,A,5/17/2024,Active
+E134,Employee 134,D01,Production,Line Operator,S01,A,10/2/2025,Active
+E135,Employee 135,D04,Warehouse,Store Assistant,S01,A,12/27/2025,Active
+E136,Employee 136,D05,Packaging,Packaging Associate,S01,A,7/5/2025,Active
+E137,Employee 137,D01,Production,Machine Operator,S03,C,12/29/2024,Active
+E138,Employee 138,D03,Maintenance,Electrician,S01,A,9/9/2025,Active
+E139,Employee 139,D01,Production,Line Operator,S01,A,6/6/2023,Active
+E140,Employee 140,D04,Warehouse,Store Assistant,S01,A,9/24/2025,Active
+E141,Employee 141,D03,Maintenance,Maintenance Technician,S01,A,1/6/2023,Active
+E142,Employee 142,D01,Production,Production Technician,S02,B,5/27/2025,Active
+E143,Employee 143,D01,Production,Machine Operator,S03,C,3/4/2023,Active
+E144,Employee 144,D04,Warehouse,Store Assistant,S03,C,4/25/2025,Active
+E145,Employee 145,D03,Maintenance,Maintenance Technician,S03,C,2/13/2023,Active
+E146,Employee 146,D01,Production,Production Technician,S01,A,7/6/2024,Active
+E147,Employee 147,D04,Warehouse,Store Assistant,S02,B,7/20/2025,Active
+E148,Employee 148,D01,Production,Machine Operator,S03,C,7/31/2023,Active
+E149,Employee 149,D01,Production,Line Operator,S03,C,12/9/2025,Active
+E150,Employee 150,D02,Quality Control,Quality Inspector,S01,A,11/5/2024,Active
+E151,Employee 151,D01,Production,Line Operator,S03,C,2/15/2025,Active
+E152,Employee 152,D01,Production,Production Technician,S01,A,7/20/2023,Active
+E153,Employee 153,D05,Packaging,Packaging Associate,S02,B,5/8/2025,Active
+E154,Employee 154,D03,Maintenance,Maintenance Technician,S02,B,6/8/2023,Active
+E155,Employee 155,D05,Packaging,Packing Operator,S01,A,9/24/2024,Active
+E156,Employee 156,D03,Maintenance,Maintenance Technician,S02,B,10/26/2025,Active
+E157,Employee 157,D01,Production,Production Technician,S02,B,3/18/2024,Active
+E158,Employee 158,D02,Quality Control,QC Technician,S01,A,5/27/2023,Active
+E159,Employee 159,D01,Production,Line Operator,S01,A,4/13/2024,Active
+E160,Employee 160,D02,Quality Control,QC Technician,S02,B,3/26/2024,Active
+E161,Employee 161,D01,Production,Production Technician,S01,A,10/6/2024,Active
+E162,Employee 162,D01,Production,Machine Operator,S01,A,4/3/2024,Active
+E163,Employee 163,D02,Quality Control,Quality Inspector,S01,A,9/18/2024,Active
+E164,Employee 164,D02,Quality Control,QC Technician,S03,C,12/10/2024,Active
+E165,Employee 165,D03,Maintenance,Maintenance Technician,S01,A,5/12/2025,Active
+E166,Employee 166,D02,Quality Control,QC Technician,S02,B,11/16/2024,Active
+E167,Employee 167,D01,Production,Production Technician,S02,B,3/17/2025,Active
+E168,Employee 168,D05,Packaging,Packaging Associate,S03,C,7/5/2024,Active
+E169,Employee 169,D02,Quality Control,Quality Inspector,S03,C,12/11/2023,Active
+E170,Employee 170,D04,Warehouse,Store Assistant,S02,B,5/7/2023,Active
+E171,Employee 171,D01,Production,Production Technician,S03,C,3/2/2023,Active
+E172,Employee 172,D01,Production,Line Operator,S01,A,7/9/2023,Active
+E173,Employee 173,D01,Production,Production Technician,S03,C,1/17/2023,Active
+E174,Employee 174,D04,Warehouse,Store Assistant,S03,C,2/12/2024,Active
+E175,Employee 175,D01,Production,Production Technician,S02,B,5/12/2023,Active
+E176,Employee 176,D01,Production,Machine Operator,S03,C,12/26/2025,Active
+E177,Employee 177,D04,Warehouse,Material Handler,S01,A,1/22/2025,Active
+E178,Employee 178,D03,Maintenance,Electrician,S02,B,12/2/2024,Active
+E179,Employee 179,D01,Production,Production Technician,S01,A,7/28/2024,Active
+E180,Employee 180,D01,Production,Line Operator,S01,A,7/4/2025,Active
+E181,Employee 181,D05,Packaging,Packing Operator,S02,B,7/7/2025,Active
+E182,Employee 182,D05,Packaging,Packaging Associate,S01,A,5/5/2024,Active
+E183,Employee 183,D01,Production,Production Technician,S01,A,4/7/2025,Active
+E184,Employee 184,D01,Production,Production Technician,S02,B,6/14/2023,Active
+E185,Employee 185,D01,Production,Production Technician,S03,C,2/18/2023,Active
+E186,Employee 186,D01,Production,Machine Operator,S01,A,6/20/2024,Active
+E187,Employee 187,D02,Quality Control,Quality Inspector,S02,B,4/3/2023,Active
+E188,Employee 188,D01,Production,Production Technician,S03,C,11/29/2024,Active
+E189,Employee 189,D03,Maintenance,Electrician,S02,B,4/15/2025,Active
+E190,Employee 190,D01,Production,Production Technician,S02,B,8/13/2024,Active
+E191,Employee 191,D01,Production,Machine Operator,S03,C,6/12/2024,Active
+E192,Employee 192,D04,Warehouse,Store Assistant,S03,C,7/6/2024,Active
+E193,Employee 193,D05,Packaging,Packing Operator,S02,B,7/20/2025,Active
+E194,Employee 194,D01,Production,Production Technician,S02,B,8/4/2024,Active
+E195,Employee 195,D01,Production,Production Technician,S02,B,10/1/2025,Active
+E196,Employee 196,D03,Maintenance,Maintenance Technician,S01,A,1/7/2024,Active
+E197,Employee 197,D01,Production,Line Operator,S01,A,10/12/2025,Active
+E198,Employee 198,D01,Production,Machine Operator,S01,A,10/17/2024,Active
+E199,Employee 199,D01,Production,Machine Operator,S01,A,2/8/2025,Active
+E200,Employee 200,D03,Maintenance,Electrician,S03,C,11/10/2024,Active
+E201,Employee 201,D02,Quality Control,QC Technician,S03,C,9/16/2025,Active
+E202,Employee 202,D04,Warehouse,Material Handler,S03,C,5/6/2025,Active
+E203,Employee 203,D05,Packaging,Packaging Associate,S01,A,3/12/2025,Active
+E204,Employee 204,D01,Production,Production Technician,S02,B,12/17/2024,Active
+E205,Employee 205,D05,Packaging,Packing Operator,S03,C,11/12/2023,Active
+E206,Employee 206,D04,Warehouse,Material Handler,S03,C,1/15/2024,Active
+E207,Employee 207,D01,Production,Line Operator,S01,A,5/1/2025,Active
+E208,Employee 208,D02,Quality Control,QC Technician,S03,C,5/24/2024,Active
+E209,Employee 209,D05,Packaging,Packing Operator,S02,B,5/19/2025,Active
+E210,Employee 210,D01,Production,Line Operator,S02,B,5/28/2025,Active
+E211,Employee 211,D05,Packaging,Packing Operator,S03,C,2/10/2023,Active
+E212,Employee 212,D01,Production,Line Operator,S01,A,4/30/2023,Active
+E213,Employee 213,D03,Maintenance,Electrician,S03,C,4/27/2025,Active
+E214,Employee 214,D05,Packaging,Packing Operator,S03,C,5/26/2025,Active
+E215,Employee 215,D01,Production,Machine Operator,S01,A,11/11/2024,Active
+E216,Employee 216,D05,Packaging,Packaging Associate,S01,A,7/17/2024,Active
+E217,Employee 217,D03,Maintenance,Electrician,S01,A,3/15/2024,Active
+E218,Employee 218,D05,Packaging,Packing Operator,S02,B,9/18/2023,Active
+E219,Employee 219,D05,Packaging,Packaging Associate,S01,A,7/23/2025,Active
+E220,Employee 220,D01,Production,Line Operator,S02,B,3/10/2024,Active
+E221,Employee 221,D01,Production,Production Technician,S03,C,7/25/2023,Active
+E222,Employee 222,D01,Production,Line Operator,S01,A,2/24/2025,Active
+E223,Employee 223,D04,Warehouse,Material Handler,S03,C,11/21/2023,Active
+E224,Employee 224,D01,Production,Machine Operator,S01,A,9/21/2024,Active
+E225,Employee 225,D05,Packaging,Packaging Associate,S03,C,10/13/2024,Active
+E226,Employee 226,D01,Production,Machine Operator,S03,C,6/28/2024,Active
+E227,Employee 227,D01,Production,Machine Operator,S02,B,3/15/2023,Active
+E228,Employee 228,D01,Production,Machine Operator,S01,A,5/11/2024,Active
+E229,Employee 229,D03,Maintenance,Maintenance Technician,S01,A,4/5/2024,Active
+E230,Employee 230,D05,Packaging,Packaging Associate,S03,C,8/15/2024,Active
+E231,Employee 231,D01,Production,Line Operator,S03,C,9/15/2023,Active
+E232,Employee 232,D01,Production,Machine Operator,S03,C,8/2/2024,Active
+E233,Employee 233,D04,Warehouse,Material Handler,S02,B,12/16/2024,Active
+E234,Employee 234,D01,Production,Machine Operator,S01,A,12/20/2023,Active
+E235,Employee 235,D01,Production,Machine Operator,S03,C,11/7/2023,Active
+E236,Employee 236,D02,Quality Control,QC Technician,S03,C,5/8/2025,Active
+E237,Employee 237,D01,Production,Production Technician,S02,B,12/25/2025,Active
+E238,Employee 238,D03,Maintenance,Electrician,S03,C,9/15/2025,Active
+E239,Employee 239,D04,Warehouse,Store Assistant,S01,A,9/7/2024,Active
+E240,Employee 240,D01,Production,Machine Operator,S02,B,11/12/2025,Active
+E241,Employee 241,D02,Quality Control,Quality Inspector,S02,B,2/9/2023,Active
+E242,Employee 242,D05,Packaging,Packing Operator,S01,A,2/14/2023,Active
+E243,Employee 243,D01,Production,Production Technician,S01,A,5/13/2024,Active
+E244,Employee 244,D02,Quality Control,Quality Inspector,S01,A,2/25/2023,Active
+E245,Employee 245,D01,Production,Production Technician,S02,B,3/8/2023,Active
+E246,Employee 246,D03,Maintenance,Electrician,S01,A,11/27/2023,Active
+E247,Employee 247,D01,Production,Machine Operator,S02,B,1/2/2023,Active
+E248,Employee 248,D01,Production,Machine Operator,S03,C,1/2/2023,Active
+E249,Employee 249,D02,Quality Control,Quality Inspector,S02,B,12/31/2023,Active
+E250,Employee 250,D01,Production,Line Operator,S03,C,7/10/2025,Active
+E251,Employee 251,D01,Production,Line Operator,S01,A,9/23/2023,Active
+E252,Employee 252,D02,Quality Control,Quality Inspector,S02,B,9/7/2023,Active
+E253,Employee 253,D01,Production,Line Operator,S03,C,2/23/2023,Active
+E254,Employee 254,D02,Quality Control,Quality Inspector,S03,C,6/14/2023,Active
+E255,Employee 255,D01,Production,Machine Operator,S01,A,10/3/2025,Active
+E256,Employee 256,D01,Production,Production Technician,S01,A,2/4/2023,Active
+E257,Employee 257,D01,Production,Line Operator,S02,B,9/22/2023,Active
+E258,Employee 258,D02,Quality Control,QC Technician,S02,B,7/19/2025,Active
+E259,Employee 259,D01,Production,Line Operator,S03,C,11/8/2024,Active
+E260,Employee 260,D01,Production,Production Technician,S03,C,7/25/2025,Active
+E261,Employee 261,D01,Production,Line Operator,S03,C,5/12/2024,Active
+E262,Employee 262,D02,Quality Control,Quality Inspector,S03,C,1/31/2024,Active
+E263,Employee 263,D04,Warehouse,Material Handler,S01,A,5/25/2025,Active
+E264,Employee 264,D02,Quality Control,QC Technician,S01,A,3/29/2024,Active
+E265,Employee 265,D01,Production,Production Technician,S01,A,2/2/2023,Active
+E266,Employee 266,D01,Production,Production Technician,S01,A,7/1/2023,Active
+E267,Employee 267,D04,Warehouse,Store Assistant,S03,C,3/19/2025,Active
+E268,Employee 268,D01,Production,Machine Operator,S03,C,10/12/2024,Active
+E269,Employee 269,D01,Production,Production Technician,S01,A,1/28/2025,Active
+E270,Employee 270,D01,Production,Machine Operator,S02,B,12/21/2025,Active
+E271,Employee 271,D01,Production,Line Operator,S01,A,12/23/2025,Active
+E272,Employee 272,D02,Quality Control,QC Technician,S01,A,9/9/2025,Active
+E273,Employee 273,D05,Packaging,Packing Operator,S02,B,11/11/2024,Active
+E274,Employee 274,D01,Production,Line Operator,S01,A,10/13/2024,Active
+E275,Employee 275,D01,Production,Production Technician,S02,B,7/4/2025,Active
+E276,Employee 276,D01,Production,Machine Operator,S02,B,9/11/2023,Active
+E277,Employee 277,D05,Packaging,Packaging Associate,S01,A,10/30/2024,Active
+E278,Employee 278,D02,Quality Control,QC Technician,S02,B,1/11/2025,Active
+E279,Employee 279,D04,Warehouse,Store Assistant,S02,B,4/10/2025,Active
+E280,Employee 280,D05,Packaging,Packaging Associate,S02,B,7/17/2024,Active
+E281,Employee 281,D01,Production,Line Operator,S03,C,7/23/2024,Active
+E282,Employee 282,D01,Production,Production Technician,S01,A,9/1/2025,Active
+E283,Employee 283,D01,Production,Line Operator,S02,B,6/13/2023,Active
+E284,Employee 284,D05,Packaging,Packaging Associate,S01,A,8/7/2023,Active
+E285,Employee 285,D05,Packaging,Packing Operator,S03,C,8/21/2023,Active
+E286,Employee 286,D02,Quality Control,QC Technician,S03,C,8/19/2025,Active
+E287,Employee 287,D01,Production,Machine Operator,S02,B,3/23/2025,Active
+E288,Employee 288,D04,Warehouse,Material Handler,S03,C,9/16/2024,Active
+E289,Employee 289,D01,Production,Production Technician,S03,C,8/5/2025,Active
+E290,Employee 290,D04,Warehouse,Store Assistant,S01,A,8/12/2023,Active
+E291,Employee 291,D04,Warehouse,Store Assistant,S01,A,12/8/2025,Active
+E292,Employee 292,D01,Production,Production Technician,S03,C,8/29/2025,Active
+E293,Employee 293,D01,Production,Line Operator,S01,A,10/28/2024,Active
+E294,Employee 294,D02,Quality Control,Quality Inspector,S02,B,10/20/2024,Active
+E295,Employee 295,D05,Packaging,Packing Operator,S02,B,8/4/2023,Active
+E296,Employee 296,D01,Production,Production Technician,S02,B,5/24/2023,Active
+E297,Employee 297,D01,Production,Machine Operator,S02,B,1/7/2024,Active
+E298,Employee 298,D05,Packaging,Packing Operator,S01,A,4/19/2023,Active
+E299,Employee 299,D04,Warehouse,Store Assistant,S03,C,11/1/2023,Active
+E300,Employee 300,D01,Production,Line Operator,S01,A,7/25/2024,Active
+E301,Employee 301,D02,Quality Control,Quality Inspector,S01,A,2/19/2023,Active
+E302,Employee 302,D02,Quality Control,Quality Inspector,S03,C,12/15/2024,Active
+E303,Employee 303,D02,Quality Control,Quality Inspector,S01,A,10/4/2023,Active
+E304,Employee 304,D01,Production,Machine Operator,S03,C,8/17/2025,Active
+E305,Employee 305,D05,Packaging,Packaging Associate,S03,C,12/11/2025,Active
+E306,Employee 306,D05,Packaging,Packing Operator,S01,A,5/31/2023,Active
+E307,Employee 307,D01,Production,Line Operator,S02,B,4/17/2023,Active
+E308,Employee 308,D05,Packaging,Packing Operator,S02,B,8/16/2024,Active
+E309,Employee 309,D01,Production,Line Operator,S01,A,6/25/2023,Active
+E310,Employee 310,D05,Packaging,Packaging Associate,S02,B,3/15/2025,Active
+E311,Employee 311,D01,Production,Production Technician,S02,B,3/19/2024,Active
+E312,Employee 312,D04,Warehouse,Store Assistant,S03,C,8/15/2023,Active
+E313,Employee 313,D05,Packaging,Packing Operator,S01,A,9/8/2025,Active
+E314,Employee 314,D01,Production,Machine Operator,S01,A,7/15/2025,Active
+E315,Employee 315,D01,Production,Machine Operator,S02,B,5/7/2024,Active
+E316,Employee 316,D01,Production,Machine Operator,S03,C,7/21/2025,Active
+E317,Employee 317,D05,Packaging,Packaging Associate,S01,A,8/4/2024,Active
+E318,Employee 318,D01,Production,Machine Operator,S01,A,6/26/2023,Active
+E319,Employee 319,D05,Packaging,Packing Operator,S03,C,5/1/2025,Active
+E320,Employee 320,D02,Quality Control,Quality Inspector,S02,B,8/3/2024,Active
+E321,Employee 321,D02,Quality Control,Quality Inspector,S02,B,5/25/2023,Active
+E322,Employee 322,D01,Production,Machine Operator,S03,C,6/11/2024,Active
+E323,Employee 323,D05,Packaging,Packing Operator,S01,A,8/30/2024,Active
+E324,Employee 324,D01,Production,Production Technician,S01,A,2/2/2023,Active
+E325,Employee 325,D01,Production,Machine Operator,S03,C,12/19/2023,Active
+E326,Employee 326,D02,Quality Control,QC Technician,S02,B,3/14/2024,Active
+E327,Employee 327,D02,Quality Control,QC Technician,S01,A,12/18/2025,Active
+E328,Employee 328,D04,Warehouse,Store Assistant,S03,C,5/28/2024,Active
+E329,Employee 329,D01,Production,Production Technician,S03,C,1/9/2024,Active
+E330,Employee 330,D01,Production,Machine Operator,S01,A,5/19/2025,Active
+E331,Employee 331,D03,Maintenance,Electrician,S03,C,5/19/2025,Active
+E332,Employee 332,D01,Production,Line Operator,S03,C,4/24/2024,Active
+E333,Employee 333,D03,Maintenance,Electrician,S01,A,12/23/2025,Active
+E334,Employee 334,D01,Production,Line Operator,S01,A,5/16/2024,Active
+E335,Employee 335,D01,Production,Production Technician,S01,A,11/23/2024,Active
+E336,Employee 336,D01,Production,Line Operator,S03,C,12/16/2023,Active
+E337,Employee 337,D04,Warehouse,Store Assistant,S02,B,12/23/2024,Active
+E338,Employee 338,D02,Quality Control,QC Technician,S02,B,11/6/2025,Active
+E339,Employee 339,D01,Production,Machine Operator,S01,A,1/12/2025,Active
+E340,Employee 340,D05,Packaging,Packaging Associate,S01,A,5/7/2024,Active
+E341,Employee 341,D05,Packaging,Packing Operator,S03,C,12/22/2025,Active
+E342,Employee 342,D02,Quality Control,Quality Inspector,S02,B,11/28/2023,Active
+E343,Employee 343,D05,Packaging,Packaging Associate,S02,B,3/19/2025,Active
+E344,Employee 344,D01,Production,Machine Operator,S02,B,2/27/2025,Active
+E345,Employee 345,D02,Quality Control,Quality Inspector,S03,C,4/4/2024,Active
+E346,Employee 346,D03,Maintenance,Electrician,S01,A,3/22/2024,Active
+E347,Employee 347,D01,Production,Production Technician,S01,A,4/11/2023,Active
+E348,Employee 348,D03,Maintenance,Electrician,S02,B,12/26/2024,Active
+E349,Employee 349,D01,Production,Production Technician,S01,A,8/5/2023,Active
+E350,Employee 350,D04,Warehouse,Material Handler,S03,C,9/28/2023,Active
+E351,Employee 351,D03,Maintenance,Electrician,S01,A,10/29/2023,Active
+E352,Employee 352,D01,Production,Machine Operator,S01,A,1/8/2025,Active
+E353,Employee 353,D05,Packaging,Packaging Associate,S01,A,8/16/2024,Active
+E354,Employee 354,D03,Maintenance,Electrician,S03,C,10/30/2024,Active
+E355,Employee 355,D01,Production,Machine Operator,S02,B,12/17/2023,Active
+E356,Employee 356,D05,Packaging,Packing Operator,S02,B,1/20/2025,Active
+E357,Employee 357,D01,Production,Production Technician,S02,B,8/16/2025,Active
+E358,Employee 358,D02,Quality Control,Quality Inspector,S02,B,10/21/2025,Active
+E359,Employee 359,D05,Packaging,Packaging Associate,S01,A,8/19/2024,Active
+E360,Employee 360,D02,Quality Control,QC Technician,S02,B,1/1/2024,Active
+E361,Employee 361,D01,Production,Production Technician,S03,C,10/8/2025,Active
+E362,Employee 362,D05,Packaging,Packing Operator,S03,C,3/26/2025,Active
+E363,Employee 363,D04,Warehouse,Store Assistant,S03,C,6/10/2024,Active
+E364,Employee 364,D01,Production,Line Operator,S01,A,12/7/2024,Active
+E365,Employee 365,D01,Production,Line Operator,S01,A,10/3/2024,Active
+E366,Employee 366,D01,Production,Line Operator,S01,A,6/12/2025,Active
+E367,Employee 367,D05,Packaging,Packing Operator,S01,A,1/9/2023,Active
+E368,Employee 368,D01,Production,Machine Operator,S03,C,7/7/2025,Active
+E369,Employee 369,D01,Production,Line Operator,S03,C,5/7/2023,Active
+E370,Employee 370,D01,Production,Machine Operator,S03,C,7/30/2023,Active
+E371,Employee 371,D01,Production,Line Operator,S02,B,11/9/2024,Active
+E372,Employee 372,D05,Packaging,Packaging Associate,S03,C,3/18/2023,Active
+E373,Employee 373,D01,Production,Machine Operator,S03,C,10/24/2023,Active
+E374,Employee 374,D05,Packaging,Packing Operator,S02,B,5/3/2023,Active
+E375,Employee 375,D04,Warehouse,Store Assistant,S01,A,4/8/2024,Active
+E376,Employee 376,D02,Quality Control,Quality Inspector,S02,B,1/21/2025,Active
+E377,Employee 377,D03,Maintenance,Maintenance Technician,S03,C,12/30/2025,Active
+E378,Employee 378,D02,Quality Control,QC Technician,S01,A,3/7/2025,Active
+E379,Employee 379,D05,Packaging,Packing Operator,S01,A,5/20/2024,Active
+E380,Employee 380,D01,Production,Line Operator,S01,A,1/6/2025,Active
+E381,Employee 381,D01,Production,Production Technician,S03,C,6/30/2025,Active
+E382,Employee 382,D04,Warehouse,Store Assistant,S02,B,12/19/2023,Active
+E383,Employee 383,D04,Warehouse,Store Assistant,S03,C,6/21/2024,Active
+E384,Employee 384,D05,Packaging,Packaging Associate,S01,A,8/20/2025,Active
+E385,Employee 385,D01,Production,Machine Operator,S01,A,8/7/2024,Active
+E386,Employee 386,D01,Production,Machine Operator,S01,A,1/1/2023,Active
+E387,Employee 387,D01,Production,Machine Operator,S03,C,2/8/2023,Active
+E388,Employee 388,D03,Maintenance,Maintenance Technician,S03,C,7/3/2023,Active
+E389,Employee 389,D01,Production,Machine Operator,S03,C,6/20/2025,Active
+E390,Employee 390,D02,Quality Control,Quality Inspector,S03,C,4/12/2023,Active
+E391,Employee 391,D01,Production,Line Operator,S03,C,10/9/2023,Active
+E392,Employee 392,D04,Warehouse,Material Handler,S02,B,4/1/2025,Active
+E393,Employee 393,D02,Quality Control,Quality Inspector,S02,B,8/29/2023,Active
+E394,Employee 394,D01,Production,Production Technician,S03,C,5/11/2023,Active
+E395,Employee 395,D01,Production,Machine Operator,S01,A,7/12/2023,Active
+E396,Employee 396,D04,Warehouse,Material Handler,S02,B,12/20/2025,Active
+E397,Employee 397,D01,Production,Machine Operator,S02,B,5/6/2024,Active
+E398,Employee 398,D01,Production,Production Technician,S03,C,12/4/2025,Active
+E399,Employee 399,D05,Packaging,Packaging Associate,S01,A,8/30/2023,Active
+E400,Employee 400,D03,Maintenance,Maintenance Technician,S01,A,3/15/2025,Active
+E401,Employee 401,D02,Quality Control,Quality Inspector,S02,B,6/26/2025,Active
+E402,Employee 402,D03,Maintenance,Electrician,S01,A,2/24/2023,Active
+E403,Employee 403,D02,Quality Control,QC Technician,S02,B,10/12/2023,Active
+E404,Employee 404,D01,Production,Machine Operator,S03,C,6/24/2025,Active
+E405,Employee 405,D02,Quality Control,QC Technician,S02,B,10/24/2023,Active
+E406,Employee 406,D02,Quality Control,Quality Inspector,S01,A,9/9/2024,Active
+E407,Employee 407,D03,Maintenance,Maintenance Technician,S01,A,1/2/2023,Active
+E408,Employee 408,D01,Production,Production Technician,S03,C,12/8/2024,Active
+E409,Employee 409,D01,Production,Machine Operator,S03,C,5/29/2024,Active
+E410,Employee 410,D02,Quality Control,Quality Inspector,S03,C,3/7/2023,Active
+E411,Employee 411,D01,Production,Line Operator,S02,B,8/3/2023,Active
+E412,Employee 412,D03,Maintenance,Electrician,S01,A,4/19/2023,Active
+E413,Employee 413,D01,Production,Line Operator,S02,B,7/12/2023,Active
+E414,Employee 414,D01,Production,Machine Operator,S03,C,12/17/2023,Active
+E415,Employee 415,D01,Production,Line Operator,S01,A,1/27/2024,Active
+E416,Employee 416,D01,Production,Line Operator,S02,B,8/13/2023,Active
+E417,Employee 417,D05,Packaging,Packaging Associate,S03,C,4/20/2023,Active
+E418,Employee 418,D01,Production,Line Operator,S01,A,11/9/2024,Active
+E419,Employee 419,D01,Production,Production Technician,S03,C,4/5/2025,Active
+E420,Employee 420,D04,Warehouse,Store Assistant,S02,B,12/27/2025,Active
+E421,Employee 421,D01,Production,Machine Operator,S02,B,12/21/2023,Active
+E422,Employee 422,D05,Packaging,Packaging Associate,S02,B,6/1/2025,Active
+E423,Employee 423,D01,Production,Machine Operator,S03,C,6/30/2024,Active
+E424,Employee 424,D02,Quality Control,QC Technician,S03,C,2/21/2024,Active
+E425,Employee 425,D01,Production,Line Operator,S02,B,5/21/2023,Active
+E426,Employee 426,D01,Production,Production Technician,S01,A,4/24/2023,Active
+E427,Employee 427,D05,Packaging,Packaging Associate,S02,B,1/28/2024,Active
+E428,Employee 428,D01,Production,Production Technician,S02,B,11/24/2024,Active
+E429,Employee 429,D05,Packaging,Packaging Associate,S03,C,3/4/2024,Active
+E430,Employee 430,D01,Production,Production Technician,S02,B,9/13/2024,Active
+E431,Employee 431,D02,Quality Control,Quality Inspector,S02,B,8/30/2024,Active
+E432,Employee 432,D01,Production,Machine Operator,S01,A,2/19/2024,Active
+E433,Employee 433,D01,Production,Line Operator,S01,A,3/2/2025,Active
+E434,Employee 434,D01,Production,Production Technician,S01,A,9/8/2024,Active
+E435,Employee 435,D04,Warehouse,Material Handler,S01,A,6/24/2025,Active
+E436,Employee 436,D05,Packaging,Packing Operator,S02,B,1/2/2025,Active
+E437,Employee 437,D01,Production,Production Technician,S03,C,3/5/2024,Active
+E438,Employee 438,D05,Packaging,Packaging Associate,S02,B,1/6/2023,Active
+E439,Employee 439,D01,Production,Production Technician,S02,B,9/8/2024,Active
+E440,Employee 440,D01,Production,Machine Operator,S03,C,7/22/2025,Active
+E441,Employee 441,D02,Quality Control,Quality Inspector,S02,B,1/6/2023,Active
+E442,Employee 442,D04,Warehouse,Material Handler,S01,A,8/20/2025,Active
+E443,Employee 443,D01,Production,Machine Operator,S02,B,10/24/2023,Active
+E444,Employee 444,D01,Production,Machine Operator,S03,C,6/27/2024,Active
+E445,Employee 445,D02,Quality Control,Quality Inspector,S03,C,11/21/2025,Active
+E446,Employee 446,D05,Packaging,Packaging Associate,S01,A,10/12/2024,Active
+E447,Employee 447,D05,Packaging,Packing Operator,S02,B,4/21/2023,Active
+E448,Employee 448,D04,Warehouse,Store Assistant,S02,B,9/10/2024,Active
+E449,Employee 449,D05,Packaging,Packaging Associate,S02,B,4/10/2024,Active
+E450,Employee 450,D01,Production,Machine Operator,S02,B,5/10/2023,Active
+E451,Employee 451,D04,Warehouse,Store Assistant,S03,C,11/8/2023,Active
+E452,Employee 452,D01,Production,Machine Operator,S03,C,1/27/2023,Active
+E453,Employee 453,D02,Quality Control,Quality Inspector,S02,B,1/25/2025,Active
+E454,Employee 454,D01,Production,Machine Operator,S02,B,2/17/2024,Active
+E455,Employee 455,D02,Quality Control,QC Technician,S01,A,5/20/2024,Active
+E456,Employee 456,D02,Quality Control,Quality Inspector,S01,A,6/2/2023,Active
+E457,Employee 457,D01,Production,Machine Operator,S01,A,4/17/2023,Active
+E458,Employee 458,D05,Packaging,Packing Operator,S02,B,6/4/2025,Active
+E459,Employee 459,D05,Packaging,Packaging Associate,S01,A,12/14/2024,Active
+E460,Employee 460,D05,Packaging,Packing Operator,S02,B,4/14/2024,Active
+E461,Employee 461,D01,Production,Machine Operator,S01,A,8/8/2024,Active
+E462,Employee 462,D05,Packaging,Packaging Associate,S03,C,2/14/2023,Active
+E463,Employee 463,D03,Maintenance,Electrician,S01,A,9/15/2025,Active
+E464,Employee 464,D01,Production,Production Technician,S03,C,7/6/2025,Active
+E465,Employee 465,D01,Production,Machine Operator,S01,A,7/3/2025,Active
+E466,Employee 466,D01,Production,Machine Operator,S02,B,9/29/2025,Active
+E467,Employee 467,D02,Quality Control,QC Technician,S02,B,5/2/2024,Active
+E468,Employee 468,D01,Production,Machine Operator,S03,C,12/7/2023,Active
+E469,Employee 469,D01,Production,Machine Operator,S01,A,11/21/2025,Active
+E470,Employee 470,D01,Production,Machine Operator,S03,C,2/14/2025,Active
+E471,Employee 471,D04,Warehouse,Material Handler,S03,C,7/11/2025,Active
+E472,Employee 472,D05,Packaging,Packaging Associate,S01,A,5/21/2025,Active
+E473,Employee 473,D02,Quality Control,QC Technician,S02,B,9/11/2025,Active
+E474,Employee 474,D05,Packaging,Packaging Associate,S03,C,6/12/2024,Active
+E475,Employee 475,D01,Production,Machine Operator,S02,B,1/31/2024,Active
+E476,Employee 476,D01,Production,Production Technician,S01,A,3/26/2023,Active
+E477,Employee 477,D04,Warehouse,Store Assistant,S02,B,10/16/2025,Active
+E478,Employee 478,D02,Quality Control,Quality Inspector,S01,A,6/22/2023,Active
+E479,Employee 479,D01,Production,Production Technician,S03,C,8/28/2023,Active
+E480,Employee 480,D02,Quality Control,QC Technician,S03,C,12/6/2025,Active
+E481,Employee 481,D01,Production,Line Operator,S01,A,6/18/2023,Active
+E482,Employee 482,D01,Production,Machine Operator,S01,A,9/14/2024,Active
+E483,Employee 483,D05,Packaging,Packaging Associate,S02,B,11/16/2024,Active
+E484,Employee 484,D01,Production,Production Technician,S03,C,11/7/2024,Active
+E485,Employee 485,D05,Packaging,Packing Operator,S03,C,1/16/2024,Active
+E486,Employee 486,D01,Production,Line Operator,S01,A,4/24/2024,Active
+E487,Employee 487,D05,Packaging,Packing Operator,S02,B,4/23/2025,Active
+E488,Employee 488,D02,Quality Control,QC Technician,S01,A,12/18/2023,Active
+E489,Employee 489,D03,Maintenance,Maintenance Technician,S02,B,4/21/2024,Active
+E490,Employee 490,D01,Production,Production Technician,S03,C,7/4/2023,Active
+E491,Employee 491,D05,Packaging,Packaging Associate,S01,A,4/28/2023,Active
+E492,Employee 492,D02,Quality Control,Quality Inspector,S02,B,7/10/2024,Active
+E493,Employee 493,D01,Production,Machine Operator,S03,C,6/16/2024,Active
+E494,Employee 494,D02,Quality Control,QC Technician,S02,B,3/15/2023,Active
+E495,Employee 495,D02,Quality Control,QC Technician,S01,A,11/29/2024,Active
+E496,Employee 496,D01,Production,Machine Operator,S03,C,5/28/2024,Active
+E497,Employee 497,D05,Packaging,Packaging Associate,S02,B,3/8/2023,Active
+E498,Employee 498,D04,Warehouse,Material Handler,S02,B,5/6/2025,Active
+E499,Employee 499,D01,Production,Machine Operator,S02,B,7/26/2025,Active
+E500,Employee 500,D03,Maintenance,Maintenance Technician,S01,A,12/26/2024,Active

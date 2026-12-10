@@ -1,0 +1,4 @@
+﻿Shift_ID,Shift_Name,Start_Time,End_Time
+S01,A,06:00,14:00
+S02,B,14:00,22:00
+S03,C,22:00,06:00
