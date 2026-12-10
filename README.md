@@ -14,7 +14,7 @@
 ![Manpower](./Screenshots/4_Manpower.png)
 
 ### 5. Key Insights
-![Key Insights](./Screenshots/5_Key_Insights.png)
+![Key Insights](./Screenshots/5_Key Insights.png)
 
 A Power BI dashboard that brings production, attendance and manpower data
 into one view, so plant performance can be checked against targets.
