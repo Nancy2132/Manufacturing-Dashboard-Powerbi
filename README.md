@@ -2,7 +2,7 @@
 ## Dashboard Screenshots
 
 ### 1. Overview
-![Overview](./Screenshots/1_Overview.png)
+![Dashboard Screenshot]https://github.com/Nancy2132/Manufacturing-Dashboard-Powerbi/blob/939ae86ddabe1cf498beb36638f50b0f9d3f16f9/Screenshots/Overview.png
 
 ### 2. Production
 ![Production](./Screenshots/2_Production.png)
